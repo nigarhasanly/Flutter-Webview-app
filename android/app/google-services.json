@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1089504358849",
+    "project_id": "webviewapp-dc4a7",
+    "storage_bucket": "webviewapp-dc4a7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1089504358849:android:7265154aeb0411e8007f40",
+        "android_client_info": {
+          "package_name": "com.example.webview_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBRQKI2XUUSRZtMvryhoOolbvIne_wj2sU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
